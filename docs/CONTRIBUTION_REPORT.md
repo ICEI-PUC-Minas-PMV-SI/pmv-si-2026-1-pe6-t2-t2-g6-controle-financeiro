@@ -1,6 +1,6 @@
 # 📊 Relatório de Contribuições do Projeto
 
-**Última atualização:** 30/11/2026 00:15
+**Última atualização:** 07/12/2026 00:14
 
 ---
 
@@ -16,17 +16,23 @@
 | Maryana Morato        |         2 |         9 |         9 |          1 |              2 |               1 |
 | Maryana Nunes Morato  |         8 |      1812 |        94 |         28 |              5 |               3 |
 | acpcampos-gif         |         2 |       145 |        64 |          2 |              2 |               2 |
-| github-actions[bot]   |        99 |       751 |       715 |          3 |             99 |               1 |
+| github-actions[bot]   |       100 |       754 |       720 |          3 |            100 |               1 |
 | github-classroom[bot] |         1 |      2152 |         0 |         45 |              1 |              13 |
 
 
 ## 📅 Contribuições Semanais (Todo o Semestre)
 
-**2026-11-16**: github-actions[bot]: 2
+**2026-11-30**: github-actions[bot]: 1
+
+**2026-11-23**: github-actions[bot]: 1
+
+**2026-11-16**: github-actions[bot]: 1
+
+**2026-11-09**: github-actions[bot]: 1
 
 **2026-11-02**: github-actions[bot]: 1
 
-**2026-10-26**: github-actions[bot]: 2
+**2026-10-26**: github-actions[bot]: 1
 
 **2026-10-19**: github-actions[bot]: 1
 
@@ -61,8 +67,6 @@
 **2026-06-29**: github-actions[bot]: 1
 
 **2026-06-22**: github-actions[bot]: 1
-
-**2026-06-15**: github-actions[bot]: 1
 
 
 
